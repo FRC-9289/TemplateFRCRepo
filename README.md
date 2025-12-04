@@ -11,3 +11,10 @@ You know how to clone this repo, and DO NOT PUSH THIS TO THE REMOTE REPO, this i
 Treat this as a study guide, FRC Comp season is coming up, and that will be the test (ik ts corny js let me be).
 
 Btw 10% of coding is theory, the rest 90% is figuring stuff out.
+
+## Problem Task:
+* Create an Elevator system; subsystem, command, and auton
+* Create a Drivetrain system; subsystem, command, and auton
+* Use PathPlanner in creating autons (documentation, etc).
+* Any others (e.g Arm, Shooter, etc)
+* Make sure these are created properly
